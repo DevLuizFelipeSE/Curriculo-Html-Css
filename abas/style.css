@@ -1,0 +1,286 @@
+/* Configurações iniciais */
+*{
+    margin: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #EDF2F4;
+    color: #000000;
+    line-height: 1.6;
+}
+
+
+
+
+/* Header Weather */
+header {
+    position: sticky;
+    background-color: #2B2D42;
+    color: #FCBF49;
+    padding: 20px 0;
+    text-align: center;
+    position: relative;
+}
+.nav #nav-list {
+    list-style: none;
+    margin: 0;
+    font-size: 2em;
+    justify-content: space-evenly;
+    display: flex;
+}
+.nav a {
+    text-decoration: none;
+    color: #FCBF49;
+}
+.header-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    justify-content: center;
+    align-content: center;
+}
+.profile-pic-container img{
+    margin-top: 10px;
+    border: 3px solid #FCBF49;
+    height: 300px;
+    border-radius: 100%;
+    box-shadow: #FCBF49 0px 0px 15px 5px;
+}
+.header-info h1 {
+    font-size: 50px;
+    margin-bottom: -5px;
+}
+.header-info p {
+    display: flex;
+    font-size: 30px;
+    margin-bottom: 5px;
+    justify-content: center;
+}
+
+
+
+
+/* About */
+.section-about {
+    background-color: #BDC6D1;
+    color: #000000;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    margin-bottom: 5em;
+}
+.section-about h2 {
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+.section-about p {
+    display: flex;
+    text-align: center;
+    font-size: 30px;
+}
+
+
+
+
+/* Experience */
+.section-experience {
+    background-color: #BDC6D1;
+    color: #000000;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    margin-bottom: 5em;
+}
+.section-experience h2 {
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+.section-experience ul {
+    list-style: none;
+    padding: 0;
+}
+
+
+
+
+/* Eduducation */
+.section-education {
+    background-color: #BDC6D1;
+    color: #000000;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    margin-bottom: 5em;
+}
+.section-education h2 {
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+.section-education ul {
+    list-style: none;
+    text-align: center;
+}
+
+
+
+
+/* Skills */
+.section-skills {
+    background-color: #BDC6D1;
+    color: #000000;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    margin-bottom: 5em;
+}
+.section-skills h2 {
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+/* Logos */
+#skills-logos {
+    display: flex;
+    grid-row: 2;
+    justify-content: space-evenly;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.skill-logo img{
+    display: flex;
+    text-align: center;
+    justify-content: space-evenly;
+    margin: 10px;
+    width: 200px;
+}
+#JavaScript-logo img{
+    width: 320px;
+}
+.skill-logo p {
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 3.5em;
+}
+.section-skills ul {
+    font-size: 25px;
+}
+.section-skills ul li {
+    margin-bottom: 10px;
+}
+.first-row-skills, .second-row-skills {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+}
+.second-row-skills {
+    gap: 50px;
+}
+
+
+
+
+/* Languages */
+.languages-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    justify-content: center;
+    align-content: center;
+}
+
+
+
+
+/* softskills */
+.soft-skills-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    justify-content: center;
+    align-content: center;
+}
+.soft-skills-list {
+    padding: 0;
+    font-size: 25px;
+}
+.soft-skills-list li {
+    margin-bottom: 10px;
+}
+
+
+
+
+/* ajuste de languages e SoftSkills */
+.languages-section, .soft-skills-section{
+    flex-direction: row;
+    gap: 50px;
+    background-color: #ffffff;
+    color: #000000;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    margin-bottom: 5em;
+    width: auto;
+}
+
+
+
+
+/* contact */
+.section-contact {
+    background-color: #BDC6D1;
+    color: #000000;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    margin-bottom: 5em;
+}
+.section-contact h2 {
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+#contact-list {
+    display: flex;
+    list-style: none;
+    padding: 10px;
+    font-size: 25px;
+    flex-direction: column;
+    align-items: center;
+}
+#contact-list li {
+    margin-bottom: 10px;
+}
+#contact-list a {
+    text-decoration: none;
+}
+#contact-list a:hover {
+    text-decoration: underline;
+}
+
+
+
+
+/* Super Duper Footer */
+.footer {
+    background-color: #2B2D42;
+    color: #FCBF49;
+    text-align: center;
+    padding: 30px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    margin-top: 20px;
+}
